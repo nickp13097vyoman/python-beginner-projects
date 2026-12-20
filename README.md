@@ -11,6 +11,6 @@ I am starting from the absolute basics of python and uploading all my mini-proje
 
 ## PROJECTS LIST 
 
-hello world & bio
-simple Calculator
-number guessing game 
+hello world & bio,
+simple Calculator,
+number guessing game,
